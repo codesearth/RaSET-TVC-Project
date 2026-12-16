@@ -1,0 +1,47 @@
+data:
+  config:
+    ambPressure: 101324.99998565002
+    burnoutThrustThres: 0.1
+    burnoutWebThres: 2.540005e-05
+    flowSeparationWarnPercent: 0.05
+    mapDim: 750
+    maxMachNumber: 0.7
+    maxMassFlux: 1406.4697609
+    maxPressure: 10342500.000000002
+    minPortThroat: 2.0
+    sepPressureRatio: 0.4
+    timestep: 0.03
+  grains:
+  - properties:
+      coreDiameter: 0.024
+      coreOffset: 0.021
+      diameter: 0.07
+      inhibitedEnds: Both
+      length: 0.228
+    type: Moon Burner
+  nozzle:
+    convAngle: 45.0
+    divAngle: 15.0
+    efficiency: 0.85
+    erosionCoeff: 0.0
+    exit: 0.012
+    slagCoeff: 0.0
+    throat: 0.0058
+    throatLength: 0.002
+  propellant:
+    density: 1770.0
+    name: RNX-57
+    tabs:
+    - a: 3.399e-06
+      k: 1.18
+      m: 45.54
+      maxPressure: 5998650.000000001
+      minPressure: 689500.0000000001
+      n: 0.4771
+      t: 1268.0
+type: !!python/object/apply:uilib.fileIO.fileTypes
+- 3
+version: !!python/tuple
+- 0
+- 6
+- 2
